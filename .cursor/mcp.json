@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "real-sycamore": {
+      "url": "http://localhost/mcp"
+    }
+  }
+}
